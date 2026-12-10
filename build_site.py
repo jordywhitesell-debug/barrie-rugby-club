@@ -2023,11 +2023,11 @@ tour_body = TOUR_STYLE + f"""
 <section class="about">
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">Travel and supervision</span>
-      <h2>Families travel, staff run the rugby.</h2>
-      <p class="lede">Families arrange their own travel to Tampa. We will give families the first training start time so travel can be booked around it.</p>
+      <span class="eyebrow">Getting there</span>
+      <h2>Plan your trip around the team.</h2>
+      <p class="lede">Families book their own travel to Tampa. We will share the first training start time so you can plan around it.</p>
     </div>
-    <p class="tour-note">Parents are strongly recommended to attend for any player aged 17 or under. Tour staff are on site for all team activities and are available to deal with any issues. Players travelling to the United States need a valid passport. Club registration is required to take part.</p>
+    <p class="tour-note">Parents are welcome, and we encourage you to come along if your player is 17 or under. Our tour staff are with the team for all team activities and are always there if anything comes up. Players need a valid passport to travel to the United States, and club registration is required to tour.</p>
   </div>
 </section>
 
@@ -2039,7 +2039,7 @@ tour_body = TOUR_STYLE + f"""
       <p class="lede">Two steps. A parent or guardian completes one registration form per player, then sends {TOUR_COST} by Interac e-Transfer to <a href="mailto:{TOUR_ETRANSFER}">{TOUR_ETRANSFER}</a>.</p>
     </div>
     <div class="tour-actions"><a class="tour-btn" href="{TOUR_REG_URL}" target="_blank" rel="noopener">Register a player</a></div>
-    <p class="tour-note">Payment is non-refundable, with one exception: if a player's team does not travel, she gets a full refund. There are no cuts. Club registration is required to tour.</p>
+    <p class="tour-note">Refunds: if a player's team does not travel, payment is refunded in full. If a player withdraws, payment is refunded less any costs already spent or committed for her at that point. There are no cuts. Club registration is required to tour.</p>
   </div>
 </section>
 
