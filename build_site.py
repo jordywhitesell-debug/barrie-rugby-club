@@ -2171,7 +2171,7 @@ with open(f'{out_dir}/resources.html', 'w') as f:
 # from nav, footer and SITEMAP.
 with open(f'{out_dir}/tour.html', 'w') as f:
     f.write(page(
-        "Tropical 7s Tour 2027: Expression of Interest | Barrie Rugby Club",
+        "Tropical 7s Tour 2027: Northern Storm | Barrie Rugby Club",
         "tour", tour_body,
         description="Northern Storm girls tour to the Tropical 7s in Tampa, Florida, 23 to 28 March 2027. Tour details, hotel group rate and payment for U16 and U18 players.",
         path='/tour', jsonld=TOUR_NOINDEX))
