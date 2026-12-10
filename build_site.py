@@ -1883,14 +1883,19 @@ fees_body = f"""
 
 
 # ---------------------------------------------------------------------------
-# TOUR PAGE (tour.html) -- Tropical 7s 2027 expression of interest.
+# TOUR PAGE (tour.html) -- Northern Storm, Tropical 7s 2027. Tour update.
 # UNLISTED: no nav/footer link, not in the sitemap, noindex. Shared by direct
-# link only. Sign-ups go to a Google Form (responses stay in Google, nothing is
-# stored on this site). Tournament facts verified against tropical7s.com on
-# 2026-11-25; the cost figure is a club estimate, not a quote.
+# link only. Expression-of-interest form closed 4 Dec 2026 and was removed on
+# 9 Dec 2026. Tournament facts verified against tropical7s.com on 2026-11-25;
+# hotel block facts from the Renaissance Tampa event manager, 7 Dec 2026.
+# The cost figure is a club estimate, not a quote.
+# Registration form and e-Transfer details from Jordy's tour notes, 9 Dec 2026.
 # ---------------------------------------------------------------------------
-TOUR_FORM_URL = "https://docs.google.com/forms/d/e/1FAIpQLSdqAyv_OUJ_2eI2cz_rxNBHZGhLREBFOQ2zscSi6w6fBHvbcw/viewform"
 TOUR_COST = "$800"
+TOUR_PAYMENT_DUE = "Thursday 31 December 2026"
+TOUR_ETRANSFER = "jwhitesell@barrierugbyclub.com"
+TOUR_REG_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeYUapMLBRyy3NOYOV5zwgCah6nQyFg6sSkVCvdFN3ryPSaIQ/viewform"
+TOUR_HOTEL_URL = "https://app.marriott.com/resview2?id=1795643682691&amp;key=GRP&amp;app=resvlink"
 TOUR_NOINDEX = '<meta name="robots" content="noindex">'
 
 TOUR_STYLE = """<style>
@@ -1902,18 +1907,16 @@ TOUR_STYLE = """<style>
 .tour-btn{display:inline-block; background:var(--navy); color:#fff !important; font-family:'Anton', sans-serif; letter-spacing:0.05em; font-size:14px; text-transform:uppercase; padding:14px 26px; border-radius:3px; text-decoration:none;}
 .tour-btn:hover{background:var(--navy-deep);}
 .tour-btn:focus-visible{outline:2px solid var(--sky); outline-offset:3px;}
-.tour-form{margin-top:28px; background:#fff; border:1px solid var(--line); border-radius:4px; overflow:hidden;}
-.tour-form iframe{display:block; width:100%; height:1500px; border:0;}
-@media (max-width:640px){ .tour-form iframe{height:1650px;} }
+.tour-actions{margin-top:24px;}
 </style>"""
 
 tour_body = TOUR_STYLE + f"""
 <section class="pagehero">
   <div class="sash"><span></span><span></span></div>
   <div class="wrap pagehero-inner">
-    <span class="eyebrow">Northern Storm girls tour &middot; Expression of interest</span>
+    <span class="eyebrow">Northern Storm girls tour &middot; Tour update</span>
     <h1>Tropical 7s. Tampa, Florida. March 2027.</h1>
-    <p>We are gauging interest in taking U16 and U18 girls to North America's largest rugby sevens festival, touring as Northern Storm. The tour is open to all girls, not only Barrie players. Tell us if you are interested by Friday 4 December 2026. This is not a commitment and no payment is due.</p>
+    <p>The tour is on. Expressions of interest closed on 4 December, and thank you to every family who signed up. Northern Storm is bringing girls from across northern Ontario: one U16 team and, subject to the organisers' approval, two U18 teams. Full payment is due {TOUR_PAYMENT_DUE}.</p>
   </div>
 </section>
 
@@ -1921,75 +1924,133 @@ tour_body = TOUR_STYLE + f"""
   <div class="wrap">
     <div class="sec-head">
       <span class="eyebrow">The tour</span>
-      <h2>Training in Florida, then two days of tournament.</h2>
-      <p class="lede">Each age group gets one or two days of training in Florida, depending on field availability, and two days of tournament play. Which days depends on the player's division.</p>
+      <h2>Prepare in Barrie, train in Florida, then two days of tournament.</h2>
+      <p class="lede">Training in Florida is planned for Wednesday 24 March, then two days of tournament play. Which days depends on the player's division.</p>
     </div>
     <div class="card-grid">
       <div class="card">
         <span class="tag">When</span>
         <h3>23 to 28 March 2027</h3>
-        <p>Tour dates, Tuesday to Sunday. The tournament itself runs 25 to 28 March at the Tournament Sportsplex of Tampa Bay.</p>
+        <p>Tour dates, Tuesday to Sunday. The tournament itself runs 25 to 28 March at the Tournament Sportsplex of Tampa Bay. Training is planned for Wednesday 24 March.</p>
       </div>
       <div class="card">
         <span class="tag">U16 girls</span>
         <h3>Thursday 25 and Friday 26 March</h3>
-        <p>Tournament play, after one or two days of training in Florida. Open to players born on or after 1 September 2010.</p>
+        <p>One team. Open to players born on or after 1 September 2010.</p>
       </div>
       <div class="card">
         <span class="tag">U18 girls</span>
         <h3>Friday 26 and Saturday 27 March</h3>
-        <p>Tournament play, after one or two days of training in Florida. Open to players born on or after 1 September 2008.</p>
+        <p>Two teams planned because of demand, subject to the organisers' approval. Open to players born on or after 1 September 2008.</p>
       </div>
     </div>
-    <p class="tour-note">Tropical 7s uses a 1 September birthday cut-off, not the calendar year used in Ontario, so some players will sit in a different age group than they do at home. That is why the form asks for a date of birth. Squads are limited to 15 players per team. Tournament details: <a href="https://www.tropical7s.com/overview" target="_blank" rel="noopener">tropical7s.com</a>. Follow the team: <a href="https://www.instagram.com/northernstormrugby/" target="_blank" rel="noopener">Northern Storm on Instagram</a>.</p>
+    <p class="tour-note">Tropical 7s uses a 1 September birthday cut-off, not the calendar year used in Ontario, so some players will sit in a different age group than they do at home. Where a player is eligible for U16, we will place her there. Squads are limited to 15 players per team. Tournament details: <a href="https://www.tropical7s.com/overview" target="_blank" rel="noopener">tropical7s.com</a>. Follow the team: <a href="https://www.instagram.com/northernstormrugby/" target="_blank" rel="noopener">Northern Storm on Instagram</a>.</p>
   </div>
 </section>
 
 <section>
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">Cost estimate</span>
-      <h2>About {TOUR_COST} per player, plus travel.</h2>
-      <p class="lede">This is an early estimate in Canadian dollars. The final figure depends on how many players sign up and on the exchange rate.</p>
+      <span class="eyebrow">Preparation</span>
+      <h2>Two sessions in Barrie. Fitness is on you.</h2>
+      <p class="lede">The tour includes two preparation sessions in Barrie, with more preparation once we are in Florida. Session dates will follow by email.</p>
+    </div>
+    <p class="tour-note">Sevens is played at pace, so every player is asked to work on her own fitness over the winter. One option is the winter performance program run by <a href="https://www.instagram.com/nprugbyacademy/" target="_blank" rel="noopener">@nprugbyacademy</a> in Barrie.</p>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Cost</span>
+      <h2>About {TOUR_COST} per player, plus travel and hotel.</h2>
+      <p class="lede">This is the current estimate in Canadian dollars. It will be firmed up once preliminary costs are confirmed. We are working on sponsors and fundraising to bring it down.</p>
     </div>
     <div class="tour-cols">
       <div class="card">
-        <span class="tag">Included in the estimate</span>
+        <span class="tag">Included</span>
         <ul class="tour-list">
           <li>Tour kit</li>
-          <li>Tournament registration</li>
+          <li>Tournament entry</li>
           <li>Athletic therapist with the team</li>
           <li>Field snacks and hydration</li>
-          <li>Transport to the field for practices and games</li>
-          <li>Tent coverage at the field</li>
+          <li>Ground transport between the hotel, training and games (being arranged)</li>
+          <li>Team tent at the field</li>
+          <li>Tour staff costs: a coach for each team and the athletic therapist</li>
         </ul>
       </div>
       <div class="card">
         <span class="tag">Not included</span>
         <ul class="tour-list">
-          <li>Flights</li>
-          <li>Accommodation (a group rate will be negotiated with a hotel)</li>
+          <li>Travel to and from Tampa</li>
+          <li>Hotel (see the group rate below)</li>
           <li>Meals away from the field</li>
           <li>Passport and travel documents</li>
           <li>Personal spending money</li>
         </ul>
       </div>
     </div>
-    <p class="tour-note">Accommodation is not part of the estimate, but a rate will be negotiated with a hotel for the tour group. Players travelling to the United States need a valid passport. Club registration is required to take part.</p>
   </div>
 </section>
 
-<section class="about" id="interest">
+<section>
   <div class="wrap">
     <div class="sec-head">
-      <span class="eyebrow">Expression of interest</span>
-      <h2>Tell us by Friday 4 December.</h2>
-      <p class="lede">Expressions of interest close on Friday 4 December 2026. A parent or guardian should complete the form for any player under 18. Answers go only to the tour organisers at Barrie Rugby Club and are used only to plan this tour.</p>
+      <span class="eyebrow">Hotel</span>
+      <h2>Renaissance Tampa International Plaza Hotel.</h2>
+      <p class="lede">We have a group block at USD 219 per room, per night, plus taxes (currently 13.5%). Each family books and pays for its own room.</p>
     </div>
-    <a class="tour-btn" href="{TOUR_FORM_URL}" target="_blank" rel="noopener">Open the form in a new tab</a>
-    <div class="tour-form">
-      <iframe src="{TOUR_FORM_URL}?embedded=true" title="Tropical 7s 2027 expression of interest form" loading="lazy">Loading the form&hellip;</iframe>
+    <div class="tour-cols">
+      <div class="card">
+        <span class="tag">Group block</span>
+        <ul class="tour-list">
+          <li>Group nights: 24 to 27 March 2027</li>
+          <li>The group rate may also be available up to three days before and after, subject to availability</li>
+          <li>Free basic wireless internet in rooms</li>
+          <li>Free self-parking during the group dates, subject to availability</li>
+        </ul>
+      </div>
+      <div class="card">
+        <span class="tag">Book by Wednesday 3 March 2027</span>
+        <p>After 3 March, unbooked rooms go back on general sale and the group rate is no longer guaranteed. Book early.</p>
+        <p>4200 Jim Walter Boulevard, Tampa, FL 33607.</p>
+      </div>
     </div>
+    <div class="tour-actions"><a class="tour-btn" href="{TOUR_HOTEL_URL}" target="_blank" rel="noopener">Book the group rate</a></div>
+  </div>
+</section>
+
+<section class="about">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Travel and supervision</span>
+      <h2>Families travel, staff run the rugby.</h2>
+      <p class="lede">Families arrange their own travel to Tampa. We will give families the first training start time so travel can be booked around it.</p>
+    </div>
+    <p class="tour-note">Parents are strongly recommended to attend for any player aged 17 or under. Tour staff are on site for all team activities and are available to deal with any issues. Players travelling to the United States need a valid passport. Club registration is required to take part.</p>
+  </div>
+</section>
+
+<section id="payment">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Register and pay</span>
+      <h2>Register and pay by {TOUR_PAYMENT_DUE}.</h2>
+      <p class="lede">Two steps. A parent or guardian completes one registration form per player, then sends {TOUR_COST} by Interac e-Transfer to <a href="mailto:{TOUR_ETRANSFER}">{TOUR_ETRANSFER}</a>.</p>
+    </div>
+    <div class="tour-actions"><a class="tour-btn" href="{TOUR_REG_URL}" target="_blank" rel="noopener">Register a player</a></div>
+    <p class="tour-note">Payment is non-refundable, with one exception: if a player's team does not travel, she gets a full refund. There are no cuts. Club registration is required to tour.</p>
+  </div>
+</section>
+
+<section class="about" id="help">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Help bring the cost down</span>
+      <h2>Parents and sponsors wanted.</h2>
+      <p class="lede">We are looking for a parent, or a small committee of parents, to lead fundraising for the girls, and for businesses willing to sponsor the tour.</p>
+    </div>
+    <div class="tour-actions"><a class="tour-btn" href="index.html#contact">Contact the club</a></div>
     <p class="tour-note">Questions about the tour? <a href="index.html#contact">Contact the club</a>.</p>
   </div>
 </section>
@@ -2112,7 +2173,7 @@ with open(f'{out_dir}/tour.html', 'w') as f:
     f.write(page(
         "Tropical 7s Tour 2027: Expression of Interest | Barrie Rugby Club",
         "tour", tour_body,
-        description="Northern Storm girls tour to the Tropical 7s in Tampa, Florida, 23 to 28 March 2027. Open to all U16 and U18 girls. Expression of interest.",
+        description="Northern Storm girls tour to the Tropical 7s in Tampa, Florida, 23 to 28 March 2027. Tour details, hotel group rate and payment for U16 and U18 players.",
         path='/tour', jsonld=TOUR_NOINDEX))
 
 # hero background video is an external file (can't be base64-embedded like the
