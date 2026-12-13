@@ -1896,6 +1896,7 @@ fees_body = f"""
 TOUR_COST = "$800"
 TOUR_PAYMENT_DUE = "Thursday 31 December 2026"
 TOUR_ETRANSFER = "jwhitesell@barrierugbyclub.com"
+TOUR_CONTACT = "jwhitesell@barrierugbyclub.com"  # 13 Dec 2026: tour questions go to Jordy, not the club inbox
 TOUR_REG_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeh-ICIZkGSMm1xdAk0cLrtDQyH2wexpKFoig1tDY8UMxlqqQ/viewform"
 TOUR_HOTEL_URL = "https://app.marriott.com/resview2?id=1795643682691&amp;key=GRP&amp;app=resvlink"
 TOUR_NOINDEX = '<meta name="robots" content="noindex">'
@@ -2052,7 +2053,7 @@ tour_body = TOUR_STYLE + f"""
       <p class="lede">We are looking for a parent, or a small committee of parents, to lead fundraising for the girls, and for businesses willing to sponsor the tour.</p>
     </div>
     <div class="tour-actions"><a class="tour-btn" href="index.html#contact">Contact the club</a></div>
-    <p class="tour-note">Questions about the tour? <a href="index.html#contact">Contact the club</a>.</p>
+    <p class="tour-note">Questions about the tour? Email Jordy Whitesell at <a href="mailto:{TOUR_CONTACT}">{TOUR_CONTACT}</a>.</p>
   </div>
 </section>
 """
