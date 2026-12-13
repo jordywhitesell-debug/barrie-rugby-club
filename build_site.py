@@ -1890,11 +1890,13 @@ fees_body = f"""
 # hotel block facts from the Renaissance Tampa event manager, 7 Dec 2026.
 # The cost figure is a club estimate, not a quote.
 # Registration form and e-Transfer details from Jordy's tour notes, 9 Dec 2026.
+# 13 Dec 2026: registration link repointed to the live form; athletic therapist
+# removed from inclusions (cut from the tour budget).
 # ---------------------------------------------------------------------------
 TOUR_COST = "$800"
 TOUR_PAYMENT_DUE = "Thursday 31 December 2026"
 TOUR_ETRANSFER = "jwhitesell@barrierugbyclub.com"
-TOUR_REG_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeYUapMLBRyy3NOYOV5zwgCah6nQyFg6sSkVCvdFN3ryPSaIQ/viewform"
+TOUR_REG_URL = "https://docs.google.com/forms/d/e/1FAIpQLSeh-ICIZkGSMm1xdAk0cLrtDQyH2wexpKFoig1tDY8UMxlqqQ/viewform"
 TOUR_HOTEL_URL = "https://app.marriott.com/resview2?id=1795643682691&amp;key=GRP&amp;app=resvlink"
 TOUR_NOINDEX = '<meta name="robots" content="noindex">'
 
@@ -1972,11 +1974,10 @@ tour_body = TOUR_STYLE + f"""
         <ul class="tour-list">
           <li>Tour kit</li>
           <li>Tournament entry</li>
-          <li>Athletic therapist with the team</li>
           <li>Field snacks and hydration</li>
           <li>Ground transport between the hotel, training and games (being arranged)</li>
           <li>Team tent at the field</li>
-          <li>Tour staff costs: a coach for each team and the athletic therapist</li>
+          <li>Tour staff costs: a coach for each team</li>
         </ul>
       </div>
       <div class="card">
